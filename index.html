@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LexiNote · 英语学习本</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand" onclick="location.hash='#/vocab'" role="button" tabindex="0" aria-label="回到首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">LexiNote</span>
+        <span class="brand-sub">词汇 · 语法 · 翻译</span>
+      </span>
+    </div>
+    <nav class="nav" id="nav" aria-label="主导航"></nav>
+    <div class="head-progress" id="headProgress" title="学习完成度"></div>
+  </div>
+</header>
+
+<main id="app" class="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <span>学习进度与薄弱记录保存在当前浏览器（localStorage），更换浏览器或清理缓存后会重置。</span>
+</footer>
+
+<script src="data-vocab.js"></script>
+<script src="data-grammar.js"></script>
+<script src="data-trans.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
