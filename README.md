@@ -4,6 +4,8 @@
 
 ![页面预览](docs/preview.png)
 
+线上预览：<https://eionlux.github.io/lexinote-english/>
+
 ## 功能
 
 ### 词汇
